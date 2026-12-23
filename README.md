@@ -10,7 +10,7 @@ Coffee Rating is a simple web application where users can vote for their favouri
 
 
 
-!\[Coffee Rating Application](screenshot.png)
+![Coffee Rating Application](./screenshot.png)
 
 
 
